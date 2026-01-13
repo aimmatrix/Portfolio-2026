@@ -6,7 +6,7 @@ export const selectedWork = [
         tech: ["Express.js", "MongoDB", "Multer"],
         description: "A comprehensive social platform for F1 enthusiasts allowing image uploads, community discussions, and race tracking.",
         highlight: "RESTful Routing & Media Handling",
-        link: "#",
+        link: "https://github.com/aimmatrix/Pitstop",
         image: null, // Placeholder
         caseStudy: {
             challenge: "Managing high-volume media uploads and real-time social interactions without compromising server performance.",
@@ -33,7 +33,7 @@ export const selectedWork = [
         tech: ["TypeScript", "SQL", "React"],
         description: "Intelligent financial tracking tool providing real-time transaction analysis and budget forecasting.",
         highlight: "Type-Safety & Real-Time Data",
-        link: "#",
+        link: "https://github.com/aimmatrix/StashAI",
         image: null, // Placeholder
         caseStudy: {
             challenge: "Maintaining 100% data integrity and type safety in a financial environment where floating-point errors or 'undefined' values can lead to critical failures.",
