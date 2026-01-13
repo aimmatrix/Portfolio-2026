@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700&display=swap');
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[#0a0a0a] text-white font-sans overflow-x-hidden;
+  background: radial-gradient(circle at 50% 0%, #1a1a2e 0%, #0a0a0a 100%);
+  cursor: none;
+  /* Hide default cursor for custom cursor */
+}
+
+/* Hide custom cursor on touch devices */
+@media (pointer: coarse) {
+  body {
+    cursor: auto;
+  }
+}
+
+.glass-panel {
+  @apply bg-glass backdrop-blur-md border border-glassBorder rounded-2xl;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-neonCyan to-neonPurple;
+}
